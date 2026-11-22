@@ -1,0 +1,12 @@
+{
+  "name": "plato",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Horarios de comida y qué pedir cuando comes fuera de casa.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
